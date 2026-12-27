@@ -2,17 +2,13 @@
 
 <p align="center"><strong>System Administration &nbsp; • &nbsp; Cybersecurity &nbsp; • &nbsp; Networking</strong></p>
 
+**ZeroHero** develops Windows utilities for IT teams. The collection covers system diagnostics, access reviews, network monitoring and incident investigation. Each download includes a single executable for Windows x64.
+
 <div dir="rtl">
 
-أنا **ZeroHero**. بعمل أدوات لويندوز عشان أختصر شوية من الوقت اللي بيضيع بين السجلات وإعدادات الجهاز.
-
-لو البارتشن قرب يتملي، افتح **Hero Disk** وشوف أكبر المجلدات. لو خدمة وقفت بعد تحديث، ابدأ بـ **Hero LogView** وشوف ويندوز سجّل إيه وقتها. ولو كنت حافظ نسخة من إعدادات الجهاز في **Hero Change**، قارنها بالحالة الحالية.
+تطوّر **ZeroHero** أدوات متخصصة لفرق تقنية المعلومات على أنظمة Windows. تغطي المجموعة تشخيص الأعطال، ومراجعة صلاحيات الوصول، ومراقبة الشبكات، وتحليل الحوادث الأمنية. لكل أداة دليل استخدام مستقل يوضّح نطاق عملها ومتطلبات التشغيل.
 
 </div>
-
-I’m **ZeroHero**. I build Windows tools for the bits of admin work that usually take a few trips between Event Viewer, Explorer and system settings.
-
-If a service stops after an update, I’d start with **Hero LogView** to see what happened around that time. If you saved a **Hero Change** snapshot beforehand, you can also check what changed. For a drive that’s filling up, go straight to **Hero Disk**.
 
 ## Available tools · الأدوات المتاحة
 
@@ -27,6 +23,13 @@ If a service stops after an update, I’d start with **Hero LogView** to see wha
 
 | Windows x64 | الاستخدام | Download · تحميل |
 |---|---|---|
+| [Hero Bandwidth](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-bandwidth) · Live TCP rates by process | سرعة النقل لكل برنامج | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.3.0/HeroBandwidth.exe) |
+| [Hero Uninstaller](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-uninstaller) · Desktop app removal and review | إزالة برامج سطح المكتب ومراجعة البقايا | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.3.0/HeroUninstaller.exe) |
+| [Hero Permissions](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-permissions) · Folder access and SMB rules | صلاحيات المجلدات والمشاركات | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.3.0/HeroPermissions.exe) |
+| [Hero Uptime](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-uptime) · Host and website availability | متابعة توافر المواقع والأجهزة | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.3.0/HeroUptime.exe) |
+| [Hero Hardware](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-hardware) · Hardware and drive health report | تقرير المكونات وحالة الأقراص | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.3.0/HeroHardware.exe) |
+| [Hero USB Control](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-usb-control) · USB storage history and policy | سجل وحدات USB وسياسات التخزين | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.3.0/HeroUSBControl.exe) |
+| [Hero Windows Repair](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-windows-repair) · Windows servicing diagnostics | فحص وإصلاح ملفات ويندوز | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.3.0/HeroWindowsRepair.exe) |
 | [Hero Disk 1.2](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-disk) · Folder tree, treemap and Recycle Bin | شجرة المجلدات وخريطة المساحة وسلة المحذوفات | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.2.0/HeroDisk.exe) |
 | [Hero CertWatch](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-certwatch) · Check HTTPS and local certificates | فحص شهادات المواقع والجهاز | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.1.0/HeroCertWatch.exe) |
 | [Hero Change](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-change) · Compare Windows snapshots | مقارنة البرامج والخدمات وبدء التشغيل | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.1.0/HeroChange.exe) |
@@ -35,11 +38,11 @@ If a service stops after an update, I’d start with **Hero LogView** to see wha
 | [Hero Patch](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-patch) · Check missing updates | فحص تحديثات ويندوز | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.1.0/HeroPatch.exe) |
 | [Hero Backup](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-backup) · Back up and restore folders | نسخ المجلدات واسترجاعها | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.1.0/HeroBackup.exe) |
 
-[الصور وشرح الاستخدام · Screenshots and guides](https://github.com/sabryadham494-ship-it/Hero-Tools#readme) · [SHA-256 · Disk 1.2](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.2.0/SHA256SUMS.txt) · [SHA-256 · Other tools 1.1](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.1.0/SHA256SUMS.txt)
+[الصور وشرح الاستخدام · Screenshots and guides](https://github.com/sabryadham494-ship-it/Hero-Tools#readme) · [SHA-256 · 1.3](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.3.0/SHA256SUMS.txt) · [SHA-256 · Disk 1.2](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.2.0/SHA256SUMS.txt) · [SHA-256 · Other tools 1.1](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.1.0/SHA256SUMS.txt)
 
-**Windows x64** · One EXE per tool. No separate .NET installation. Start normally and elevate only when needed.
+**Windows x64** · One EXE per tool. No separate .NET installation. Bandwidth and Windows Repair request elevation.
 
-كل أداة ملف واحد. افتحها عادي، واختار تشغيل كمسؤول بس لو محتاج صلاحيات أوسع.
+تتطلب أداتا Bandwidth وWindows Repair صلاحيات المسؤول.
 
 ## واجهتك مشكلة؟ · Found a bug?
 
