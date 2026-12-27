@@ -2,13 +2,21 @@
 
 <p align="center"><strong>System Administration &nbsp; • &nbsp; Cybersecurity &nbsp; • &nbsp; Networking</strong></p>
 
-**ZeroHero** develops Windows utilities for IT teams. The collection covers system diagnostics, access reviews, network monitoring and incident investigation. Each download includes a single executable for Windows x64.
-
 <div dir="rtl">
 
-تطوّر **ZeroHero** أدوات متخصصة لفرق تقنية المعلومات على أنظمة Windows. تغطي المجموعة تشخيص الأعطال، ومراجعة صلاحيات الوصول، ومراقبة الشبكات، وتحليل الحوادث الأمنية. لكل أداة دليل استخدام مستقل يوضّح نطاق عملها ومتطلبات التشغيل.
+أنا **ZeroHero**، مسؤول أنظمة وشبكات، وبطوّر أدوات لويندوز بتساعدني في تشخيص الأعطال ومراجعة أمان الأجهزة.
+
+لما حد يقول لي «مش عارف أفتح الفولدر من على الشبكة»، أول حاجة براجعها هي صلاحيات الحساب على المجلد وعلى المشاركة. عشان كده عملت **Hero Permissions**. بقيت أقدر أراجع الاتنين من نفس الأداة وأشوف فين أكمّل الفحص.
+
+هنا بنشر الأدوات دي، وبشرح بالمصري والإنجليزي إمتى تستخدم كل واحدة وإزاي تقرأ النتيجة.
 
 </div>
+
+I’m **ZeroHero**. I manage Windows systems and networks, and I build tools to troubleshoot problems and review security settings.
+
+When someone tells me they can’t open a shared folder, I check two things first. What does the folder allow, and what does the network share allow? I built **Hero Permissions** so I could check both in one place.
+
+I share my tools here with guides in Egyptian Arabic and English explaining when to use each one and how to read the results.
 
 ## Windows tools by category · الأدوات حسب التخصص
 
