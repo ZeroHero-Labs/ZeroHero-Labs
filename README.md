@@ -10,48 +10,76 @@
 
 </div>
 
-## Available tools · الأدوات المتاحة
+## Windows tools by category · الأدوات حسب التخصص
 
-| [Hero Watch 7.0](https://github.com/sabryadham494-ship-it/Hero-Watch) | [Hero RDP 4.0](https://github.com/sabryadham494-ship-it/Hero-RDP) |
-| :--- | :--- |
-| [![Hero Watch — sample scan results](watch.png)](https://github.com/sabryadham494-ship-it/Hero-Watch) | [![Hero RDP — example connection history](rdp.png)](https://github.com/sabryadham494-ship-it/Hero-RDP) |
-| لو شاكك إن فيه برنامج تعدين على جهازك، راجع العمليات والملفات والبرامج اللي بتشتغل مع بداية ويندوز. | شوف محاولات الدخول الفاشلة والاتصالات الناجحة جنب بعض لكل عنوان IP، وراجع أول وآخر اتصال. |
-| Check processes, files and startup entries for signs of cryptomining. Review the evidence before quarantining a file. | Compare failed logins with recorded connections for each IP. See which accounts appeared and when. |
-| [الدليل · Guide](https://github.com/sabryadham494-ship-it/Hero-Watch#readme) · [تحميل · Download EXE](https://github.com/sabryadham494-ship-it/Hero-Watch/releases/latest/download/HeroWatch.exe) | [الدليل · Guide](https://github.com/sabryadham494-ship-it/Hero-RDP#readme) · [تحميل · Download EXE](https://github.com/sabryadham494-ship-it/Hero-RDP/releases/latest/download/HeroRDP.exe) |
+| Collection · القسم | Tools · عدد الأدوات | Scope · النطاق |
+|---|---:|---|
+| [System Administration · إدارة الأنظمة](https://github.com/sabryadham494-ship-it/Hero-SysAdmin) | 14 | Systems, devices and support · الأجهزة والدعم الفني |
+| [Networking · الشبكات](https://github.com/sabryadham494-ship-it/Hero-Network) | 4 | Wi-Fi, connectivity and monitoring · الاتصال والمراقبة |
+| [Cybersecurity · الأمن السيبراني](https://github.com/sabryadham494-ship-it/Hero-Security) | 8 | Access, policy and file review · الصلاحيات والحماية |
 
-## Hero Tools
+Open a collection for screenshots and documentation, or expand a section for direct downloads.
 
-| Windows x64 | الاستخدام | Download · تحميل |
+اختار القسم لعرض الشرح والصور، أو افتح القائمة تحت للتحميل المباشر.
+
+<details>
+<summary>System Administration · إدارة الأنظمة</summary>
+
+[Guides, screenshots and releases · الشرح والصور والإصدارات](https://github.com/sabryadham494-ship-it/Hero-SysAdmin)
+
+| Tool · الأداة | الاستخدام | Download · تحميل |
 |---|---|---|
-| [Hero Bandwidth](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-bandwidth) · Live TCP rates by process | سرعة النقل لكل برنامج | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.3.0/HeroBandwidth.exe) |
-| [Hero Uninstaller](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-uninstaller) · Desktop app removal and review | إزالة برامج سطح المكتب ومراجعة البقايا | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.3.0/HeroUninstaller.exe) |
-| [Hero Permissions](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-permissions) · Folder access and SMB rules | صلاحيات المجلدات والمشاركات | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.3.0/HeroPermissions.exe) |
-| [Hero Uptime](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-uptime) · Host and website availability | متابعة توافر المواقع والأجهزة | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.3.0/HeroUptime.exe) |
-| [Hero Hardware](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-hardware) · Hardware and drive health report | تقرير المكونات وحالة الأقراص | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.3.0/HeroHardware.exe) |
-| [Hero USB Control](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-usb-control) · USB storage history and policy | سجل وحدات USB وسياسات التخزين | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.3.0/HeroUSBControl.exe) |
-| [Hero Windows Repair](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-windows-repair) · Windows servicing diagnostics | فحص وإصلاح ملفات ويندوز | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.3.0/HeroWindowsRepair.exe) |
+| [Hero AD Manager](https://github.com/sabryadham494-ship-it/Hero-SysAdmin#hero-ad-manager) · Review account status | مراجعة حسابات الدومين | [EXE](https://github.com/sabryadham494-ship-it/Hero-SysAdmin/releases/download/v1.0.0/HeroADManager.exe) |
+| [Hero BSOD Analyzer](https://github.com/sabryadham494-ship-it/Hero-SysAdmin#hero-bsod-analyzer) · Inspect crash dumps | تحليل ملفات الأعطال | [EXE](https://github.com/sabryadham494-ship-it/Hero-SysAdmin/releases/download/v1.0.0/HeroBSODAnalyzer.exe) |
+| [Hero Printer Doctor](https://github.com/sabryadham494-ship-it/Hero-SysAdmin#hero-printer-doctor) · Check print queues | تشخيص الطابعات | [EXE](https://github.com/sabryadham494-ship-it/Hero-SysAdmin/releases/download/v1.0.0/HeroPrinterDoctor.exe) |
+| [Hero Driver Manager](https://github.com/sabryadham494-ship-it/Hero-SysAdmin#hero-driver-manager) · Review and export drivers | مراجعة التعريفات ونسخها | [EXE](https://github.com/sabryadham494-ship-it/Hero-SysAdmin/releases/download/v1.0.0/HeroDriverManager.exe) |
+| [Hero Duplicate Finder](https://github.com/sabryadham494-ship-it/Hero-SysAdmin#hero-duplicate-finder) · Match files by content | اكتشاف الملفات المكررة | [EXE](https://github.com/sabryadham494-ship-it/Hero-SysAdmin/releases/download/v1.0.0/HeroDuplicateFinder.exe) |
+| [Hero Performance](https://github.com/sabryadham494-ship-it/Hero-SysAdmin#hero-performance) · Monitor CPU, RAM and disk | متابعة الأداء | [EXE](https://github.com/sabryadham494-ship-it/Hero-SysAdmin/releases/download/v1.0.0/HeroPerformance.exe) |
 | [Hero Disk 1.2](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-disk) · Folder tree, treemap and Recycle Bin | شجرة المجلدات وخريطة المساحة وسلة المحذوفات | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.2.0/HeroDisk.exe) |
-| [Hero CertWatch](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-certwatch) · Check HTTPS and local certificates | فحص شهادات المواقع والجهاز | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.1.0/HeroCertWatch.exe) |
-| [Hero Change](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-change) · Compare Windows snapshots | مقارنة البرامج والخدمات وبدء التشغيل | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.1.0/HeroChange.exe) |
-| [Hero Shield](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-shield) · Review nine Windows settings | مراجعة ٩ إعدادات أمان | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.1.0/HeroShield.exe) |
-| [Hero LogView](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-logview) · Review Windows errors | مراجعة أخطاء ويندوز | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.1.0/HeroLogView.exe) |
-| [Hero Patch](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-patch) · Check missing updates | فحص تحديثات ويندوز | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.1.0/HeroPatch.exe) |
 | [Hero Backup](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-backup) · Back up and restore folders | نسخ المجلدات واسترجاعها | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.1.0/HeroBackup.exe) |
+| [Hero Change](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-change) · Compare Windows snapshots | مقارنة البرامج والخدمات وبدء التشغيل | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.1.0/HeroChange.exe) |
+| [Hero LogView](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-logview) · Review Windows errors | مراجعة أخطاء ويندوز | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.1.0/HeroLogView.exe) |
+| [Hero Hardware](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-hardware) · Hardware and drive health report | تقرير المكونات وحالة الأقراص | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.3.0/HeroHardware.exe) |
+| [Hero Patch](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-patch) · Check missing updates | فحص تحديثات ويندوز | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.1.0/HeroPatch.exe) |
+| [Hero Windows Repair](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-windows-repair) · Windows servicing diagnostics | فحص وإصلاح ملفات ويندوز | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.3.0/HeroWindowsRepair.exe) |
+| [Hero Uninstaller](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-uninstaller) · Desktop app removal and review | إزالة برامج سطح المكتب ومراجعة البقايا | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.3.0/HeroUninstaller.exe) |
 
-[الصور وشرح الاستخدام · Screenshots and guides](https://github.com/sabryadham494-ship-it/Hero-Tools#readme) · [SHA-256 · 1.3](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.3.0/SHA256SUMS.txt) · [SHA-256 · Disk 1.2](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.2.0/SHA256SUMS.txt) · [SHA-256 · Other tools 1.1](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.1.0/SHA256SUMS.txt)
+</details>
 
-**Windows x64** · One EXE per tool. No separate .NET installation. Bandwidth and Windows Repair request elevation.
+<details>
+<summary>Networking · الشبكات</summary>
 
-تتطلب أداتا Bandwidth وWindows Repair صلاحيات المسؤول.
+[Guides, screenshots and releases · الشرح والصور والإصدارات](https://github.com/sabryadham494-ship-it/Hero-Network)
 
-## واجهتك مشكلة؟ · Found a bug?
+| Tool · الأداة | الاستخدام | Download · تحميل |
+|---|---|---|
+| [Hero WiFi Analyzer](https://github.com/sabryadham494-ship-it/Hero-Network#hero-wifi-analyzer) · Review signal and channels | تحليل الإشارة والقنوات | [EXE](https://github.com/sabryadham494-ship-it/Hero-Network/releases/download/v1.0.0/HeroWiFiAnalyzer.exe) |
+| [Hero Network Repair](https://github.com/sabryadham494-ship-it/Hero-Network#hero-network-repair) · Diagnose adapter and DNS issues | تشخيص وإصلاح الاتصال | [EXE](https://github.com/sabryadham494-ship-it/Hero-Network/releases/download/v1.0.0/HeroNetworkRepair.exe) |
+| [Hero Bandwidth](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-bandwidth) · Live TCP rates by process | سرعة النقل لكل برنامج | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.3.0/HeroBandwidth.exe) |
+| [Hero Uptime](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-uptime) · Host and website availability | متابعة توافر المواقع والأجهزة | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.3.0/HeroUptime.exe) |
 
-<div dir="rtl">
+</details>
 
-ابعتلي إصدار ويندوز، وآخر خطوة عملتها، ونص رسالة الخطأ. لو هترفق صورة، خبّي أسماء المستخدمين وعناوين الشبكة وأي بيانات خاصة الأول.
+<details>
+<summary>Cybersecurity · الأمن السيبراني</summary>
 
-</div>
+[Guides, screenshots and releases · الشرح والصور والإصدارات](https://github.com/sabryadham494-ship-it/Hero-Security)
 
-Tell me which Windows version you’re using, what you clicked and what happened next. Please hide usernames, IP addresses and private details in screenshots.
+| Tool · الأداة | الاستخدام | Download · تحميل |
+|---|---|---|
+| [Hero Firewall Manager](https://github.com/sabryadham494-ship-it/Hero-Security#hero-firewall-manager) · Compare and back up rules | مقارنة قواعد الحماية | [EXE](https://github.com/sabryadham494-ship-it/Hero-Security/releases/download/v1.0.0/HeroFirewallManager.exe) |
+| [Hero Document Inspector](https://github.com/sabryadham494-ship-it/Hero-Security#hero-document-inspector) · Check Office and PDF indicators | فحص مؤشرات المستندات | [EXE](https://github.com/sabryadham494-ship-it/Hero-Security/releases/download/v1.0.0/HeroDocumentInspector.exe) |
+| [Hero Permissions](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-permissions) · Folder access and SMB rules | صلاحيات المجلدات والمشاركات | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.3.0/HeroPermissions.exe) |
+| [Hero USB Control](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-usb-control) · USB storage history and policy | سجل وحدات USB وسياسات التخزين | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.3.0/HeroUSBControl.exe) |
+| [Hero CertWatch](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-certwatch) · Check HTTPS and local certificates | فحص شهادات المواقع والجهاز | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.1.0/HeroCertWatch.exe) |
+| [Hero Shield](https://github.com/sabryadham494-ship-it/Hero-Tools#hero-shield) · Review nine Windows settings | مراجعة ٩ إعدادات أمان | [EXE](https://github.com/sabryadham494-ship-it/Hero-Tools/releases/download/v1.1.0/HeroShield.exe) |
+| [Hero Watch](https://github.com/sabryadham494-ship-it/Hero-Watch) | مراجعة مؤشرات التعدين | [EXE](https://github.com/sabryadham494-ship-it/Hero-Watch/releases/latest/download/HeroWatch.exe) |
+| [Hero RDP](https://github.com/sabryadham494-ship-it/Hero-RDP) | سجل الدخول عن بُعد | [EXE](https://github.com/sabryadham494-ship-it/Hero-RDP/releases/latest/download/HeroRDP.exe) |
 
-[Hero Watch issues](https://github.com/sabryadham494-ship-it/Hero-Watch/issues) · [Hero RDP issues](https://github.com/sabryadham494-ship-it/Hero-RDP/issues) · [Hero Tools issues](https://github.com/sabryadham494-ship-it/Hero-Tools/issues)
+</details>
+
+## Support · الدعم
+
+Report issues in the relevant repository. Include your Windows version and remove private details from screenshots.
+
+بلّغ عن المشكلة في مستودع الأداة، واذكر إصدار ويندوز واخفي بياناتك من الصور.
