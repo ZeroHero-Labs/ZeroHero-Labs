@@ -4,17 +4,15 @@
 
 <div dir="rtl">
 
-أهلًا، أنا **ZeroHero** 👋
+أنا **ZeroHero**. بعمل أدوات لويندوز عشان أختصر شوية من الوقت اللي بيضيع بين السجلات وإعدادات الجهاز.
 
-هنا بنشر أدوات بعملها عشان تسهّل شغل إدارة الأنظمة والأمن السيبراني والشبكات. بحب أبدأ بسؤال بسيط زي «إيه اللي بيشتغل لوحده مع بداية ويندوز؟» أو «هل حد قدر يدخل على الجهاز بعد كل محاولات الدخول الفاشلة دي؟».
-
-هتلاقي مع كل أداة شرح بالعربي والإنجليزي وصورة للواجهة، عشان تعرف قبل ما تحمّلها إذا كانت هتفيدك.
+لو البارتشن قرب يتملي، افتح **Hero Disk** وشوف أكبر المجلدات. لو خدمة وقفت بعد تحديث، ابدأ بـ **Hero LogView** وشوف ويندوز سجّل إيه وقتها. ولو كنت حافظ نسخة من إعدادات الجهاز في **Hero Change**، قارنها بالحالة الحالية.
 
 </div>
 
-I build tools for system administration, cybersecurity and networking. Most of my ideas start with a question. What runs when Windows starts? Did anyone get in after all those failed sign-ins?
+I’m **ZeroHero**. I build Windows tools for the bits of admin work that usually take a few trips between Event Viewer, Explorer and system settings.
 
-Each project includes a screenshot and a guide in Arabic and English so you can see what it does before downloading it.
+If a service stops after an update, I’d start with **Hero LogView** to see what happened around that time. If you saved a **Hero Change** snapshot beforehand, you can also check what changed. For a drive that’s filling up, go straight to **Hero Disk**.
 
 ## Available tools · الأدوات المتاحة
 
