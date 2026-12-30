@@ -1,14 +1,18 @@
 ![ZeroHero](ZeroHero-banner.png)
 
-<p align="center"><strong>System Administration &nbsp; • &nbsp; Cybersecurity &nbsp; • &nbsp; Networking</strong></p>
+<p align="center"><strong>Blue Team &nbsp; • &nbsp; Security Operations &nbsp; • &nbsp; Systems Administration</strong></p>
 
 <div dir="rtl">
 
-أنا **ZeroHero**، مسؤول أنظمة وشبكات. شغلي اليومي بيشمل إدارة أجهزة وسيرفرات Windows، ومتابعة أداء الشبكة، وتشخيص أعطال الاتصال. براجع صلاحيات المستخدمين وسجلات الدخول، وبتابع أي نشاط غير معتاد على الأجهزة.
+شغلي بيجمع بين إدارة الأنظمة والدفاع السيبراني. في مركز العمليات الأمنية، بتابع التنبيهات وبحلّل نشاط الأجهزة وحركة الشبكة عشان أحدد مصدر التهديد ومدى تأثيره.
+
+وقت الاستجابة لحادث، بربط سجلات الدخول بصلاحيات الحسابات والنشاط اللي حصل على الأجهزة المتأثرة. وفي إدارة الثغرات، بحدّد أولوية المعالجة حسب خطورة الثغرة وأهمية الخدمة اللي ممكن تتأثر بيها.
 
 </div>
 
-I’m **ZeroHero**, a systems and network administrator. I manage Windows workstations and servers, monitor network performance, and troubleshoot connectivity issues. I also review access permissions and sign-in logs to investigate unusual activity.
+I work in security operations and systems administration. In the SOC, I investigate alerts by tracing activity across endpoints and network traffic to identify where a threat started and how far it spread.
+
+During incident response, I compare sign-in records with account permissions and activity on affected systems. When prioritizing vulnerabilities, I weigh the severity of each issue against the impact it could have on critical services.
 
 ## Windows tools by category · الأدوات حسب التخصص
 
