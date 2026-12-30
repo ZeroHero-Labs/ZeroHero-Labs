@@ -14,9 +14,9 @@ I’m **ZeroHero**, a systems and network administrator. I manage Windows workst
 
 | Collection · القسم | Tools · عدد الأدوات | Scope · النطاق |
 |---|---:|---|
-| [System Administration · إدارة الأنظمة](https://github.com/ZeroHero-Labs/Hero-SysAdmin) | 20 | Systems, devices and support · الأجهزة والدعم الفني |
-| [Networking · الشبكات](https://github.com/ZeroHero-Labs/Hero-Network) | 7 | Wi-Fi, connectivity and monitoring · الاتصال والمراقبة |
-| [Cybersecurity · الأمن السيبراني](https://github.com/ZeroHero-Labs/Hero-Security) | 9 | Access, policy and file review · الصلاحيات والحماية |
+| [System Administration · إدارة الأنظمة](https://github.com/ZeroHero-Labs/Hero-SysAdmin) | 25 | Systems, devices and support · الأجهزة والدعم الفني |
+| [Networking · الشبكات](https://github.com/ZeroHero-Labs/Hero-Network) | 12 | Wi-Fi, connectivity and monitoring · الاتصال والمراقبة |
+| [Cybersecurity · الأمن السيبراني](https://github.com/ZeroHero-Labs/Hero-Security) | 14 | Access, policy and file review · الصلاحيات والحماية |
 
 Open a collection for screenshots and documentation, or expand a section for direct downloads.
 
@@ -29,6 +29,11 @@ Open a collection for screenshots and documentation, or expand a section for dir
 
 | Tool · الأداة | الاستخدام | Download · تحميل |
 |---|---|---|
+| [Hero Profile Manager](https://github.com/ZeroHero-Labs/Hero-SysAdmin#hero-profile-manager) · Profile data copy | نسخ بيانات المستخدم | [EXE](https://github.com/ZeroHero-Labs/Hero-SysAdmin/releases/download/v1.2.0/HeroProfileManager.exe) |
+| [Hero Service Manager](https://github.com/ZeroHero-Labs/Hero-SysAdmin#hero-service-manager) · Service state and dependencies | الخدمات والاعتماديات | [EXE](https://github.com/ZeroHero-Labs/Hero-SysAdmin/releases/download/v1.2.0/HeroServiceManager.exe) |
+| [Hero Storage Analyzer](https://github.com/ZeroHero-Labs/Hero-SysAdmin#hero-storage-analyzer) · Disk and pool health | الأقراص ومجموعات التخزين | [EXE](https://github.com/ZeroHero-Labs/Hero-SysAdmin/releases/download/v1.2.0/HeroStorageAnalyzer.exe) |
+| [Hero Virtual Manager](https://github.com/ZeroHero-Labs/Hero-SysAdmin#hero-virtual-manager) · Local Hyper-V | إدارة Hyper-V | [EXE](https://github.com/ZeroHero-Labs/Hero-SysAdmin/releases/download/v1.2.0/HeroVirtualManager.exe) |
+| [Hero File Lock](https://github.com/ZeroHero-Labs/Hero-SysAdmin#hero-file-lock) · Local file owners | البرامج اللي فاتحة الملف | [EXE](https://github.com/ZeroHero-Labs/Hero-SysAdmin/releases/download/v1.2.0/HeroFileLock.exe) |
 | [Hero Server Health](https://github.com/ZeroHero-Labs/Hero-SysAdmin#hero-server-health) · Windows health snapshot | حالة الخوادم | [EXE](https://github.com/ZeroHero-Labs/Hero-SysAdmin/releases/download/v1.1.0/HeroServerHealth.exe) |
 | [Hero File Server Manager](https://github.com/ZeroHero-Labs/Hero-SysAdmin#hero-file-server-manager) · SMB sessions and shares | المشاركات والجلسات | [EXE](https://github.com/ZeroHero-Labs/Hero-SysAdmin/releases/download/v1.1.0/HeroFileServerManager.exe) |
 | [Hero GPO Analyzer](https://github.com/ZeroHero-Labs/Hero-SysAdmin#hero-gpo-analyzer) · Policy sources and precedence | مصادر السياسات | [EXE](https://github.com/ZeroHero-Labs/Hero-SysAdmin/releases/download/v1.1.0/HeroGPOAnalyzer.exe) |
@@ -59,6 +64,11 @@ Open a collection for screenshots and documentation, or expand a section for dir
 
 | Tool · الأداة | الاستخدام | Download · تحميل |
 |---|---|---|
+| [Hero IPAM](https://github.com/ZeroHero-Labs/Hero-Network#hero-ipam) · IPv4 register | سجل العناوين | [EXE](https://github.com/ZeroHero-Labs/Hero-Network/releases/download/v1.2.0/HeroIPAM.exe) |
+| [Hero DNS Manager](https://github.com/ZeroHero-Labs/Hero-Network#hero-dns-manager) · Windows DNS A records | سجلات DNS | [EXE](https://github.com/ZeroHero-Labs/Hero-Network/releases/download/v1.2.0/HeroDNSManager.exe) |
+| [Hero Route Monitor](https://github.com/ZeroHero-Labs/Hero-Network#hero-route-monitor) · IPv4 route changes | تغييرات المسار | [EXE](https://github.com/ZeroHero-Labs/Hero-Network/releases/download/v1.2.0/HeroRouteMonitor.exe) |
+| [Hero VPN Monitor](https://github.com/ZeroHero-Labs/Hero-Network#hero-vpn-monitor) · Tunnel status | متابعة اتصال VPN | [EXE](https://github.com/ZeroHero-Labs/Hero-Network/releases/download/v1.2.0/HeroVPNMonitor.exe) |
+| [Hero Subnet Studio](https://github.com/ZeroHero-Labs/Hero-Network#hero-subnet-studio) · VLSM planning | تخطيط الشبكات | [EXE](https://github.com/ZeroHero-Labs/Hero-Network/releases/download/v1.2.0/HeroSubnetStudio.exe) |
 | [Hero SNMP Dashboard](https://github.com/ZeroHero-Labs/Hero-Network#hero-snmp-dashboard) · Interface traffic and errors | عدادات المنفذ | [EXE](https://github.com/ZeroHero-Labs/Hero-Network/releases/download/v1.1.0/HeroSNMPDashboard.exe) |
 | [Hero Network Diagram](https://github.com/ZeroHero-Labs/Hero-Network#hero-network-diagram) · Interactive CSV topology | رسم الشبكة | [EXE](https://github.com/ZeroHero-Labs/Hero-Network/releases/download/v1.1.0/HeroNetworkDiagram.exe) |
 | [Hero DHCP Manager](https://github.com/ZeroHero-Labs/Hero-Network#hero-dhcp-manager) · IPv4 scopes and utilization | متابعة نطاقات DHCP | [EXE](https://github.com/ZeroHero-Labs/Hero-Network/releases/download/v1.1.0/HeroDHCPManager.exe) |
@@ -76,6 +86,11 @@ Open a collection for screenshots and documentation, or expand a section for dir
 
 | Tool · الأداة | الاستخدام | Download · تحميل |
 |---|---|---|
+| [Hero Integrity](https://github.com/ZeroHero-Labs/Hero-Security#hero-integrity) · Folder integrity | متابعة تغييرات الملفات | [EXE](https://github.com/ZeroHero-Labs/Hero-Security/releases/download/v1.2.0/HeroIntegrity.exe) |
+| [Hero BitLocker Manager](https://github.com/ZeroHero-Labs/Hero-Security#hero-bitlocker-manager) · BitLocker protection | حماية BitLocker | [EXE](https://github.com/ZeroHero-Labs/Hero-Security/releases/download/v1.2.0/HeroBitLockerManager.exe) |
+| [Hero Browser Guard](https://github.com/ZeroHero-Labs/Hero-Security#hero-browser-guard) · Browser extensions | إضافات المتصفح | [EXE](https://github.com/ZeroHero-Labs/Hero-Security/releases/download/v1.2.0/HeroBrowserGuard.exe) |
+| [Hero Security Timeline](https://github.com/ZeroHero-Labs/Hero-Security#hero-security-timeline) · Security events | أحداث الأمان | [EXE](https://github.com/ZeroHero-Labs/Hero-Security/releases/download/v1.2.0/HeroSecurityTimeline.exe) |
+| [Hero File Trust](https://github.com/ZeroHero-Labs/Hero-Security#hero-file-trust) · Authenticode checks | توقيع الملفات | [EXE](https://github.com/ZeroHero-Labs/Hero-Security/releases/download/v1.2.0/HeroFileTrust.exe) |
 | [Hero Email Analyzer](https://github.com/ZeroHero-Labs/Hero-Security#hero-email-analyzer) · Offline EML review | مراجعة رسائل البريد | [EXE](https://github.com/ZeroHero-Labs/Hero-Security/releases/download/v1.1.0/HeroEmailAnalyzer.exe) |
 | [Hero Firewall Manager](https://github.com/ZeroHero-Labs/Hero-Security#hero-firewall-manager) · Compare and back up rules | مقارنة قواعد الحماية | [EXE](https://github.com/ZeroHero-Labs/Hero-Security/releases/download/v1.0.0/HeroFirewallManager.exe) |
 | [Hero Document Inspector](https://github.com/ZeroHero-Labs/Hero-Security#hero-document-inspector) · Check Office and PDF indicators | فحص مؤشرات المستندات | [EXE](https://github.com/ZeroHero-Labs/Hero-Security/releases/download/v1.0.0/HeroDocumentInspector.exe) |
